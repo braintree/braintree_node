@@ -325,7 +325,7 @@ describe("TransactionGateway", () => {
       "",
       "   ",
       null,
-      123,
+      1.5,
       {},
     ];
 

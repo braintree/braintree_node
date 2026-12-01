@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.41.1
+
+- Fix regression where integer IDs (e.g. `customer.find(12345)`) were rejected with a `NotFoundError` by the path traversal validation. Integer IDs are accepted again; all other non-string values and path-traversal strings are still rejected
+
 ## 3.41.0
 
 - Add `Transaction.reverse()` to automatically void or fully refund a transaction

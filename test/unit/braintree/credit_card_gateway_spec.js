@@ -340,7 +340,7 @@ describe("CreditCardGateway - path traversal", () => {
     "",
     "   ",
     null,
-    123,
+    1.5,
     {},
   ];
 

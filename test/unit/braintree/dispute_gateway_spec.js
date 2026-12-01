@@ -41,7 +41,7 @@ describe("DisputeGateway", function () {
       "..%2f..%2fvictim",
       "..",
       ".",
-      123,
+      1.5,
       {},
     ];
 
@@ -179,7 +179,7 @@ describe("DisputeGateway", function () {
       "..%2f..%2fvictim",
       "..",
       ".",
-      123,
+      1.5,
       {},
     ];
 
@@ -248,7 +248,7 @@ describe("DisputeGateway", function () {
       "..%2f..%2fvictim",
       "..",
       ".",
-      123,
+      1.5,
       {},
     ];
 
@@ -297,7 +297,7 @@ describe("DisputeGateway", function () {
       "..%2f..%2fvictim",
       "..",
       ".",
-      123,
+      1.5,
       {},
     ];
 
@@ -346,7 +346,7 @@ describe("DisputeGateway", function () {
       "..%2f..%2fvictim",
       "..",
       ".",
-      123,
+      1.5,
       {},
     ];
 
@@ -427,7 +427,7 @@ describe("DisputeGateway", function () {
       "..%2f..%2fvictim",
       "..",
       ".",
-      123,
+      1.5,
       {},
     ];
 

@@ -17,7 +17,7 @@ describe("PaymentMethodNonceGateway", () => {
       "",
       "   ",
       null,
-      123,
+      1.5,
       {},
     ];
 

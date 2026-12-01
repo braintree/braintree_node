@@ -17,7 +17,7 @@ describe("TransactionLineItemGateway", () => {
       "",
       "   ",
       null,
-      123,
+      1.5,
       {},
     ];
 

@@ -349,7 +349,7 @@ describe("SubscriptionGateway", () => {
       "",
       "   ",
       null,
-      123,
+      1.5,
       {},
     ];
 

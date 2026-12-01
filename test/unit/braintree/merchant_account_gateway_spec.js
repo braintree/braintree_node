@@ -17,7 +17,7 @@ describe("MerchantAccountGateway", () => {
       "",
       "   ",
       null,
-      123,
+      1.5,
       {},
     ];
 

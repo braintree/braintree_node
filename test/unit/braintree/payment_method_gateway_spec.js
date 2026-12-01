@@ -149,7 +149,7 @@ describe("PaymentMethodGateway", function () {
       "",
       "   ",
       null,
-      123,
+      1.5,
       {},
     ];
 

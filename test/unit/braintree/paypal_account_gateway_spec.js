@@ -17,7 +17,7 @@ describe("PayPalAccountGateway", () => {
       "",
       "   ",
       null,
-      123,
+      1.5,
       {},
     ];
 

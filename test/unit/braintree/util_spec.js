@@ -699,6 +699,11 @@ describe("Util", function () {
       "a-b_c-D9",
       "1234567890",
       "a",
+      // integer ids are stringified before the allowlist check
+      123,
+      0,
+      -7,
+      Number.MAX_SAFE_INTEGER,
     ];
 
     validSegments.forEach((segment) => {
@@ -724,15 +729,21 @@ describe("Util", function () {
       "abc def",
       null,
       undefined, // eslint-disable-line no-undefined
-      123,
+      1.5,
+      NaN,
+      Infinity,
+      -Infinity,
+      1e21, // stringifies to "1e+21", which is outside the allowlist
+      true,
+      false,
       {},
       [],
+      [123],
+      () => "123",
     ];
 
     invalidSegments.forEach((segment) => {
-      it(`returns true for an invalid segment: ${JSON.stringify(
-        segment
-      )}`, () => {
+      it(`returns true for an invalid segment: ${String(segment)}`, () => {
         assert.isTrue(Util.isInvalidPathSegment(segment));
       });
     });

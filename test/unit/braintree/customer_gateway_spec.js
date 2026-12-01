@@ -140,7 +140,7 @@ describe("CustomerGateway", () => {
       "",
       "   ",
       null,
-      123,
+      1.5,
       {},
     ];
 
